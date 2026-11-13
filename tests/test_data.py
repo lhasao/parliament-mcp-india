@@ -80,6 +80,12 @@ class RealDatasetTests(unittest.TestCase):
             self.assertTrue(committees[0]["current"], bill["title"])
             self.assertTrue(committees[0]["members"], bill["title"])
 
+    def test_bill_timeline_comes_from_prs_history(self):
+        d = ParliamentDataset.load()
+        tl = d.bill_timeline("pesticide")["timeline"]
+        self.assertEqual(tl[0], {"stage": "Introduced", "chamber": "Rajya Sabha", "date": "Mar 23, 2020"})
+        self.assertIn("Report", [e["stage"] for e in tl])
+
     def test_every_tracked_bill_loads(self):
         d = ParliamentDataset.load()
         self.assertTrue(d.bills)

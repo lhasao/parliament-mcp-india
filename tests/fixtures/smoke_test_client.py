@@ -21,7 +21,7 @@ def payload(result):
     return json.loads(result.content[0].text)
 
 
-EXPECTED_TOOLS = ["get_committee", "get_member", "list_bills", "list_committees",
+EXPECTED_TOOLS = ["bill_timeline", "get_committee", "get_member", "list_bills", "list_committees",
                   "list_members", "relevant_mps_for_bill", "search_members"]
 
 

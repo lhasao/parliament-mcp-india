@@ -19262,6 +19262,19 @@
      "last_mentioned": "2026-11-13"
     }
    ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Aug 03, 2026"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Standing Committee",
+     "date": "Sep 01, 2026"
+    }
+   ],
    "permissions": {
     "retrieval": "allowed",
     "redistribution": "allowed"
@@ -19276,6 +19289,19 @@
     {
      "committee_id": "joint-committee-on-the-foreign-contribution-regulation-amendment-bill-2026",
      "last_mentioned": "2026-11-12"
+    }
+   ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Mar 25, 2026"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Aug 12, 2026"
     }
    ],
    "permissions": {
@@ -19294,6 +19320,24 @@
      "last_mentioned": "2026-07-24"
     }
    ],
+   "status": "Pending",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Mar 23, 2026"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Mar 23, 2026"
+    },
+    {
+     "stage": "Report",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Aug 03, 2026"
+    }
+   ],
    "permissions": {
     "retrieval": "allowed",
     "redistribution": "allowed"
@@ -19308,6 +19352,24 @@
     {
      "committee_id": "finance",
      "last_mentioned": "2026-07-21"
+    }
+   ],
+   "status": "Pending",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Dec 18, 2025"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Standing Committee",
+     "date": "Dec 18, 2025"
+    },
+    {
+     "stage": "Report",
+     "chamber": "Standing Committee",
+     "date": "Jul 23, 2026"
     }
    ],
    "permissions": {
@@ -19326,6 +19388,19 @@
      "last_mentioned": "2026-09-11"
     }
    ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Dec 15, 2025"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Dec 16, 2025"
+    }
+   ],
    "permissions": {
     "retrieval": "allowed",
     "redistribution": "allowed"
@@ -19340,6 +19415,19 @@
     {
      "committee_id": "joint-committee-on-the-constitution-130th-amendment-bill-2025-the-jammu-and-kashmir-reorganisation-amendment-bill-2025-and-the-government-of-union-territories-amendment-bill-2025",
      "last_mentioned": "2026-07-17"
+    }
+   ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Aug 20, 2025"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Aug 20, 2025"
     }
    ],
    "permissions": {
@@ -19358,6 +19446,19 @@
      "last_mentioned": "2026-07-17"
     }
    ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Aug 20, 2025"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Aug 20, 2025"
+    }
+   ],
    "permissions": {
     "retrieval": "allowed",
     "redistribution": "allowed"
@@ -19372,6 +19473,19 @@
     {
      "committee_id": "joint-committee-on-the-constitution-130th-amendment-bill-2025-the-jammu-and-kashmir-reorganisation-amendment-bill-2025-and-the-government-of-union-territories-amendment-bill-2025",
      "last_mentioned": "2026-07-17"
+    }
+   ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Aug 20, 2025"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Aug 20, 2025"
     }
    ],
    "permissions": {
@@ -19390,6 +19504,19 @@
      "last_mentioned": "2026-10-30"
     }
    ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Dec 17, 2024"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Dec 19, 2024"
+    }
+   ],
    "permissions": {
     "retrieval": "allowed",
     "redistribution": "allowed"
@@ -19406,6 +19533,19 @@
      "last_mentioned": "2026-10-30"
     }
    ],
+   "status": "In Committee",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Lok Sabha",
+     "date": "Dec 17, 2024"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Joint Parliamentary Committee",
+     "date": "Dec 19, 2024"
+    }
+   ],
    "permissions": {
     "retrieval": "allowed",
     "redistribution": "allowed"
@@ -19420,6 +19560,24 @@
     {
      "committee_id": "agriculture",
      "last_mentioned": "2021-12-16"
+    }
+   ],
+   "status": "Pending",
+   "timeline": [
+    {
+     "stage": "Introduced",
+     "chamber": "Rajya Sabha",
+     "date": "Mar 23, 2020"
+    },
+    {
+     "stage": "In Committee",
+     "chamber": "Standing Committee",
+     "date": "Jun 03, 2021"
+    },
+    {
+     "stage": "Report",
+     "chamber": "Standing Committee",
+     "date": "Dec 21, 2021"
     }
    ],
    "permissions": {

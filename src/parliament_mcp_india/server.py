@@ -90,6 +90,15 @@ def list_bills() -> list[dict]:
 
 
 @server.tool()
+def bill_timeline(bill: str) -> dict:
+    """A tracked bill's stage history from PRS: which House introduced it and when, committee referral, reports. Accepts a PRS bill slug or part of the bill's title."""
+    result = _data().bill_timeline(_text(bill, "bill", 200))
+    if result is None:
+        raise _not_found("tracked bill (or the title matched more than one)", bill)
+    return result
+
+
+@server.tool()
 def relevant_mps_for_bill(bill: str) -> dict:
     """The MPs on the committee examining a bill. Accepts a PRS bill slug or part of the bill's title."""
     result = _data().relevant_mps_for_bill(_text(bill, "bill", 200))

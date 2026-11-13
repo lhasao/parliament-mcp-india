@@ -104,6 +104,20 @@ class ParliamentDataset:
         hits = [b for b in self.bills if q and q in _norm(b["title"])]
         return hits[0] if len(hits) == 1 else None
 
+    def bill_timeline(self, bill: str) -> dict | None:
+        """A bill's stage history from its PRS page: introduction, committee referral, reports."""
+        b = self.find_bill(bill)
+        if b is None:
+            return None
+        return {
+            "bill": {"id": b["id"], "title": b["title"], "prs_url": b["prs_url"]},
+            "status": b.get("status"),
+            "timeline": b.get("timeline", []),
+            "note": "Stages as listed by PRS. A stage not listed has not happened, as of the retrieval date.",
+            "retrieved_on": self.retrieved_on,
+            "attribution": self.attribution,
+        }
+
     def relevant_mps_for_bill(self, bill: str) -> dict | None:
         """MPs on the committee(s) examining a bill. Relevance means a documented role, not support."""
         b = self.find_bill(bill)

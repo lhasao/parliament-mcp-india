@@ -281,6 +281,9 @@ def build(bills_path: Path, cache: Path | None) -> dict:
             "title": record["title"],
             "prs_url": record["url"],
             "committees": links,
+            # Stage history as shown on the bill's PRS page (from the CitizenView timeline snapshot).
+            "status": record.get("status"),
+            "timeline": record.get("events", []),
         })
 
     for c in committees:
