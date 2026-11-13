@@ -35,6 +35,7 @@ Claude Code: `claude mcp add parliament-india -- uvx --from git+https://github.c
 | `list_committees` / `get_committee` | Committees, chairs and full membership |
 | `list_bills` | Tracked bills and the committees examining them |
 | `relevant_mps_for_bill` | The MPs on the committee examining a bill |
+| `bill_timeline` | A bill's PRS stage history: introduction, committee referral, reports. *Added 13 Nov 2026 during the Apart AI x Epistemics sprint (branch `sprint/bill-timeline-tool`); the rest predates it.* |
 
 Covers the 18th Lok Sabha, current Rajya Sabha members and all parliamentary committees. A bill is
 linked to a committee only when that committee's own PRS page names it. "Relevant" means the MP
